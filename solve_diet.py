@@ -1,9 +1,9 @@
 ﻿import numpy as np
 from scipy.optimize import linprog, OptimizeResult
 
-from data.Diet import Diet
-from data.Product import Product
-from data.Requirements import Requirements
+from data_types.Diet import Diet
+from data_types.Product import Product
+from data_types.Requirements import Requirements
 
 
 def solve_diet(products: list[Product], req: Requirements):

@@ -1,4 +1,4 @@
-﻿from data.Diet import Diet
+﻿from data_types.Diet import Diet
 
 
 def output(diet: Diet):

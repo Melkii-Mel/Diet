@@ -1,6 +1,6 @@
 ﻿from dataclasses import dataclass
 
-from data.Product import Product
+from types.Product import Product
 
 
 @dataclass

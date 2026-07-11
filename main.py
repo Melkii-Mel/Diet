@@ -1,5 +1,5 @@
-﻿from data.Product import Product
-from data.enum.Goal import Goal
+﻿from data_types.Product import Product
+from data_types.enum.Goal import Goal
 from get_requirements import get_requirements
 from output import output
 from solve_diet import solve_diet
@@ -136,5 +136,5 @@ products = [
     ),
 ]
 
-requirements = get_requirements(60, Goal.Recomposition)
+requirements = get_requirements(60, Goal.RECOMPOSITION)
 print(output(solve_diet(products, requirements)))
